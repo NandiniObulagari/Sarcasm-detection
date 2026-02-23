@@ -1,0 +1,48 @@
+# ----------------------
+# Python
+# ----------------------
+# __pycache__/
+# *.pyc
+# *.pyo
+# *.pyd
+.env
+venv/
+ENV/
+src\__pycache__
+*.pyc
+*.pyo
+*.pyd
+# ----------------------
+# Data & Artifacts (IMPORTANT)
+# ----------------------
+data/
+artifacts/
+app/artifacts/
+models/
+
+# ----------------------
+# Model files
+# ----------------------
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# ----------------------
+# Outputs / Reports
+# ----------------------
+*.csv
+*.parquet
+*.json
+*.png
+*.jpg
+*.jpeg
+
+# ----------------------
+# System / VS Code
+# ----------------------
+.DS_Store
+Thumbs.db
+.vscode/
